@@ -1,1 +1,2 @@
-Welcome to GuildedParties' official wiki!
+## Welcome to GuildedParties' official wiki!
+
